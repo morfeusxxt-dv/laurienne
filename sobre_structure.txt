@@ -1,0 +1,240 @@
+Lauriene Pereira - Sobre - Desktop (FRAME)
+  Remova_a_logo_do_fundo_202606151349 1 (RECTANGLE)
+    [IMAGE imageRef: 8143105904e8bf9f8c53c3b52faf42cb5f6a4539]
+  Sec01 (FRAME)
+    Use_the_reference_photo_(imagem_202606221902 1 (RECTANGLE)
+      [IMAGE imageRef: f16c8f6b2f96d2eaf51daa95fe5b62b7561172b6]
+    Ellipse 17 (ELLIPSE)
+    Ellipse 18 (ELLIPSE)
+    Ellipse 19 (ELLIPSE)
+    A Dra. Lauriene Pereira atua há mais de 10 anos na ginecologia, buscando constantemente novos tratamentos para melhorar a qualidade de vida das mulheres — de adolescentes em transformação a mulheres que buscam medicina preventiva de qualidade. Atua também na vanguarda da medicina regenerativa funcional e estética, com práticas cirúrgicas e não cirúrgicas para regenerar o funcionamento e a aparência da região íntima feminina. (TEXT)
+      "A Dra. Lauriene Pereira atua há mais de 10 anos na ginecologia, buscando constantemente novos tratamentos para melhorar a qualidade de vida das mulheres — de adolescentes em transformação a mulheres que buscam medicina preventiva de qualidade. Atua também na vanguarda da medicina regenerativa funcional e estética, com práticas cirúrgicas e não cirúrgicas para regenerar o funcionamento e a aparência da região íntima feminina."
+    Referência em experiência e profissionalismo (TEXT)
+      "Referência em experiência e profissionalismo"
+  Sec2 (FRAME)
+    Ellipse 18 (ELLIPSE)
+    Frame 16 (FRAME)
+      Frame 5 (FRAME)
+        Atualmente reside em Brasília com sua família e atua na clínica Unna Vitta, onde atende centenas de mulheres buscando proporcionar atendimento personalizado e humanizado em um ambiente acolhedor, moderno e sofisticado.  (TEXT)
+          "Atualmente reside em Brasília com sua família e atua na clínica Unna Vitta, onde atende centenas de mulheres buscando proporcionar atendimento personalizado e humanizado em um ambiente acolhedor, moderno e sofisticado. "
+        A satisfação em exercer com excelência sua profissão, é com certeza sua maior motivação. A ginecologia, talvez uma das áreas mais desafiadoras da medicina,  permite compreender um pouco as inquietações e indagações do universo feminino. (TEXT)
+          "A satisfação em exercer com excelência sua profissão, é com certeza sua maior motivação. A ginecologia, talvez uma das áreas mais desafiadoras da medicina,  permite compreender um pouco as inquietações e indagações do universo feminino."
+      Frame 10 (FRAME)
+        image 20 (RECTANGLE)
+          [IMAGE imageRef: 34c5b9ccc1de01cd8891c76b5383b97b53d2bdb0]
+        image 19 (RECTANGLE)
+          [IMAGE imageRef: 666b66bfe598d0ef208c91f136e1809cde089410]
+        image 21 (RECTANGLE)
+          [IMAGE imageRef: 9f1a47db5b26aeff92d91e0fbac627d0b31f7a4b]
+  Sec3 (FRAME)
+    Frame 2 (FRAME)
+      Como é realizado o serviço (TEXT)
+        "Como é realizado o serviço"
+      Atendo diariamente na Clinica Unna Vitta, meu foco inicial é uma consulta de cirurgia plástica humanizada focando no desejo do paciente com o objetivo de ajudar a cuidar da sua saúde de forma preventiva, curativa ou estética. Tendo como propósito uma escuta acolhedora, completa e empática. (TEXT)
+        "Atendo diariamente na Clinica Unna Vitta, meu foco inicial é uma consulta de cirurgia plástica humanizada focando no desejo do paciente com o objetivo de ajudar a cuidar da sua saúde de forma preventiva, curativa ou estética. Tendo como propósito uma escuta acolhedora, completa e empática."
+      button (INSTANCE)
+        icon / jam-icons / outline & logos / plus (INSTANCE)
+          Vector (VECTOR)
+        Text Container (FRAME)
+          Button Text (TEXT)
+            "Agende uma consulta"
+        icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+          Vector (VECTOR)
+    Rectangle 5 (FRAME)
+      CARD (GROUP)
+        Rectangle 5 (RECTANGLE)
+        Agendamento (TEXT)
+          "Agendamento"
+        Lorem Ipsum is simply dummy text of the printing (TEXT)
+          "Lorem Ipsum is simply dummy text of the printing "
+        Ellipse 1 (ELLIPSE)
+      CIRCLE (GROUP)
+        Ellipse 2 (ELLIPSE)
+        Ellipse 3 (ELLIPSE)
+        1 (TEXT)
+          "1"
+    Rectangle 6 (FRAME)
+      CARD (GROUP)
+        Rectangle 5 (RECTANGLE)
+        Agendamento (TEXT)
+          "Consulta personalizada "
+        Lorem Ipsum is simply dummy text of the printing (TEXT)
+          "Lorem Ipsum is simply dummy text of the printing "
+        Ellipse 1 (ELLIPSE)
+      CIRCLE (GROUP)
+        Ellipse 2 (ELLIPSE)
+        Ellipse 3 (ELLIPSE)
+        1 (TEXT)
+          "2"
+    Rectangle 7 (FRAME)
+      CARD (GROUP)
+        Rectangle 5 (RECTANGLE)
+        Agendamento (TEXT)
+          "Transformação"
+        Lorem Ipsum is simply dummy text of the printing (TEXT)
+          "Lorem Ipsum is simply dummy text of the printing "
+        Ellipse 1 (ELLIPSE)
+      CIRCLE (GROUP)
+        Ellipse 2 (ELLIPSE)
+        Ellipse 3 (ELLIPSE)
+        1 (TEXT)
+          "3"
+    Vector 1 (VECTOR)
+    Vector 2 (VECTOR)
+  Header (FRAME)
+    Group 4 (GROUP)
+      Vector (VECTOR)
+      Vector (VECTOR)
+      Vector (VECTOR)
+    Início (TEXT)
+      "Início"
+    Dr. Guilherme Cunha (TEXT)
+      "Dra. Lauriene Pereira"
+    Procedimentos (TEXT)
+      "Tratamentos"
+    A Clínica (TEXT)
+      "A Clínica"
+    button (INSTANCE)
+      icon / jam-icons / outline & logos / plus (INSTANCE)
+        Vector (VECTOR)
+      Text Container (FRAME)
+        Button Text (TEXT)
+          "Agende uma consulta"
+      icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+        Vector (VECTOR)
+  Sec7 (FRAME)
+    Frame 2 (FRAME)
+      Unna Vitta: Tudo para o seu conforto (TEXT)
+        "Unna Vitta: Tudo para o seu conforto"
+      Fundada há mais de 5 anos, foi construída a partir da idealização e do sonho do casal de médicos Lauriene Pereira e Guilherme Cunha. (TEXT)
+        "Fundada há mais de 5 anos, foi construída a partir da idealização e do sonho do casal de médicos Lauriene Pereira e Guilherme Cunha."
+      Atuando com excelência em Cirurgia Plástica e Ginecologia Regenerativa, contando com os melhores e mais modernos tratamentos. (TEXT)
+        "Atuando com excelência em Cirurgia Plástica e Ginecologia Regenerativa, contando com os melhores e mais modernos tratamentos."
+      button (INSTANCE)
+        icon / jam-icons / outline & logos / plus (INSTANCE)
+          Vector (VECTOR)
+        Text Container (FRAME)
+          Button Text (TEXT)
+            "Conheça nossa clínica"
+        icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+          Vector (VECTOR)
+    Rectangle 5 (RECTANGLE)
+      [IMAGE imageRef: 35e2370f9f18511a968fda372f5407827a0abad6]
+      [IMAGE imageRef: de164686bc70832d9c2db6a42c56809e04a56041]
+  Sec7 (FRAME)
+    Rectangle 8 (RECTANGLE)
+    Frame 17 (FRAME)
+      Rectangle 5 (RECTANGLE)
+        [IMAGE imageRef: 53af1f380a1c615d4dd83130dfd45cb69060b552]
+      Frame 2 (FRAME)
+        Agende uma consulta comigo (TEXT)
+          "Agende uma consulta comigo"
+        Group 34 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Seu nome"
+          Input (FRAME)
+            Container (FRAME)
+        Group 35 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Seu whatsapp"
+          Input (FRAME)
+            Container (FRAME)
+        Group 36 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Qual o tratamento?"
+          Input (FRAME)
+            Container (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Agende sua consulta"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+  Desktop / M / logo-center / menu + icons + copy / layout 5 (FRAME)
+    Top (FRAME)
+      _menu (INSTANCE)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Dra.Lauriene Pereira"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Tratamentos"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "A Clínica"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Fourteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Fifteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Sixteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+      Group 2 (GROUP)
+        Mask group (GROUP)
+          image 22 (RECTANGLE)
+            [IMAGE imageRef: 3ce40b3df82b28834584ae9466ec3a6cb4077792]
+          Rectangle 7 (RECTANGLE)
+      Social Icons (FRAME)
+        icon / jam-icons / outline & logos / youtube (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / facebook (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / twitter (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / instagram (INSTANCE)
+          Vector (VECTOR)
+          Vector (VECTOR)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / linkedin (INSTANCE)
+          Vector (VECTOR)
+    Guilherme Cunha @ 2026. Todos os direitos reservados (TEXT)
+      "Guilherme Cunha @ 2026. Todos os direitos reservados"
+  Frame 5 (FRAME)
+    “Satisfação em cuidar da sua autoestima e bem-estar, com profissionalismo e excelência.” (TEXT)
+      "“Satisfação em cuidar da sua autoestima e bem-estar, com profissionalismo e excelência.”"

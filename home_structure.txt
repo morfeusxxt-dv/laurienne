@@ -1,0 +1,303 @@
+Lauriene Pereira - Home - Desktop (FRAME)
+  Remova_a_logo_do_fundo_202606151349 1 (RECTANGLE)
+    [IMAGE imageRef: 8143105904e8bf9f8c53c3b52faf42cb5f6a4539]
+  Sec01 (FRAME)
+    koi 1 (RECTANGLE)
+      [IMAGE imageRef: 501cb8a0da9731f7103985c442fa8c4bf9fa54e6]
+    Frame 2 (FRAME)
+      Excelência em saúde e beleza da mulher (TEXT)
+        "Excelência em\nsaúde e beleza da mulher"
+      Botões (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Agende uma consulta"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Conheça os procecimentos"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+      Frame 4 (FRAME)
+        image 15 (RECTANGLE)
+          [IMAGE imageRef: ca6d30dc281ffdc55a143d0dbc1ff9313b0661a4]
+        Star 6 (STAR)
+        Star 7 (STAR)
+        Star 8 (STAR)
+        Star 9 (STAR)
+        Star 10 (STAR)
+        Nota 5.0 no Google (TEXT)
+          "Nota 5.0\nno Google"
+    Header (FRAME)
+      Group 4 (GROUP)
+        Vector (VECTOR)
+        Vector (VECTOR)
+        Vector (VECTOR)
+      Início (TEXT)
+        "Início"
+      Dr. Guilherme Cunha (TEXT)
+        "Dra. Lauriene Pereira"
+      Procedimentos (TEXT)
+        "Tratamentos"
+      A Clínica (TEXT)
+        "A Clínica"
+  Sec2 (FRAME)
+    Ellipse 5 (ELLIPSE)
+    Frame 5 (FRAME)
+      Frame 6 (FRAME)
+        TRATAMENTOS (TEXT)
+          "TRATAMENTOS"
+      Sua saúde íntima é a nossa prioridade (TEXT)
+        "Sua saúde íntima é a nossa prioridade"
+      Quando a saúde íntima se torna prioridade, a qualidade de vida se transforma. Não deixe que os incômodos com sua intimidade atrapalhem sua confiança.  (TEXT)
+        "Quando a saúde íntima se torna prioridade, a qualidade de vida se transforma. Não deixe que os incômodos com sua intimidade atrapalhem sua confiança. "
+      button (INSTANCE)
+        icon / jam-icons / outline & logos / plus (INSTANCE)
+          Vector (VECTOR)
+        Text Container (FRAME)
+          Button Text (TEXT)
+            "Veja todos os tratamentos"
+        icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+          Vector (VECTOR)
+    Card especialidade (FRAME)
+      [IMAGE imageRef: 576ac0c86d1429c73d76b9059954b3e0c033f0af]
+      Beauty Day (TEXT)
+        "Beauty Day"
+      Frame 3 (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Conheça a técnica"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+    Card especialidade (FRAME)
+      [IMAGE imageRef: 576ac0c86d1429c73d76b9059954b3e0c033f0af]
+      Harmonização Íntima (TEXT)
+        "Harmonização\nÍntima"
+      Frame 3 (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Conheça a técnica"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+    Card especialidade (FRAME)
+      [IMAGE imageRef: 576ac0c86d1429c73d76b9059954b3e0c033f0af]
+      Sexualidade feminina (TEXT)
+        "Sexualidade feminina"
+      Frame 3 (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Conheça a técnica"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
+  Sec1.5 (FRAME)
+    Rectangle 4 (RECTANGLE)
+    ATENDIMENTO PARTICULAR (TEXT)
+      "ATENDIMENTO PARTICULAR"
+  Frame 4 (FRAME)
+    Frame 7 (FRAME)
+      Dra. Lauriene Pereira (TEXT)
+        "Dra. Lauriene Pereira"
+      Há mais de 10 anos atuo na ginecologia e busco incansavelmente novas alternativas e tratamentos para melhorar a qualidade de vida das mulheres. Meu atendimento abrange desde adolescentes que buscam informações e respostas para seus anseios e transformações corporais até mulheres que desejam uma medicina preventiva de qualidade. (TEXT)
+        "Há mais de 10 anos atuo na ginecologia e busco incansavelmente novas alternativas e tratamentos para melhorar a qualidade de vida das mulheres. Meu atendimento abrange desde adolescentes que buscam informações e respostas para seus anseios e transformações corporais até mulheres que desejam uma medicina preventiva de qualidade."
+    Frame 14 (FRAME)
+      Group 5 (GROUP)
+        Group 4 (GROUP)
+          Vector (VECTOR)
+          Vector (VECTOR)
+          Vector (VECTOR)
+        Coloque_a_mulher_enviada_(imagem_202606221218 1 (RECTANGLE)
+          [IMAGE imageRef: 38269a4b74dc4b67e7215db0cc9cead3e43b8220]
+        Coloque_a_mulher_enviada_(imagem_202606221218 2 (RECTANGLE)
+          [IMAGE imageRef: 38269a4b74dc4b67e7215db0cc9cead3e43b8220]
+        Coloque_a_mulher_enviada_(imagem_202606221218 3 (RECTANGLE)
+          [IMAGE imageRef: 38269a4b74dc4b67e7215db0cc9cead3e43b8220]
+        Coloque_a_mulher_enviada_(imagem_202606221218 4 (RECTANGLE)
+          [IMAGE imageRef: 38269a4b74dc4b67e7215db0cc9cead3e43b8220]
+        FOTO (GROUP)
+          image 12 (RECTANGLE)
+            [IMAGE imageRef: aca76c6a8994c49874e9ddac915dd10d4b35b89d]
+      button (INSTANCE)
+        icon / jam-icons / outline & logos / plus (INSTANCE)
+          Vector (VECTOR)
+        Text Container (FRAME)
+          Button Text (TEXT)
+            "Conheça a Dra. Lauriene Pereira"
+        icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+          Vector (VECTOR)
+  Sec4 (FRAME)
+    [IMAGE imageRef: e5328a1bde45dd052b189406db1df4aa0b0d1950]
+    Resultados reais das nossas clientes (TEXT)
+      "Resultados reais das nossas clientes"
+    Frame 15 (FRAME)
+      Frame 6 (FRAME)
+        Group 7 (GROUP)
+          Márcia Mussi (TEXT)
+            "Márcia Mussi"
+          Group 8 (GROUP)
+            Star 6 (STAR)
+            Star 7 (STAR)
+            Star 8 (STAR)
+            Star 9 (STAR)
+            Star 10 (STAR)
+        Sou paciente da Dra Lauriene há muitos anos , e só tenho coisas boas pra dizer... pois sempre fui muito acolhida por ela e tbm por todas as colaboradoras da clínica.. atendimento impecável ! Faço anualmente acompanhamento da minha saúde ginecológica com ela, pois faço TRH com implantes semi absorvíveis, e desde então a minha qualidade de vida mudou bastante, pois a Dra é muito criteriosa e cuida muito bem dessa fase da menopausa. E pra finalizar indico a Dra para as minhas amigas e conhecidas , pois alem do conhecimento e a dedicação, ela é muito atenciosa sempre! Muita gratidão por ela! 🌹❤️ (TEXT)
+          "Sou paciente da Dra Lauriene há muitos anos , e só tenho coisas boas pra dizer... pois sempre fui muito acolhida por ela e tbm por todas as colaboradoras da clínica.. atendimento impecável ! Faço anualmente acompanhamento da minha saúde ginecológica com ela, pois faço TRH com implantes semi absorvíveis, e desde então a minha qualidade de vida mudou bastante, pois a Dra é muito criteriosa e cuida muito bem dessa fase da menopausa. E pra finalizar indico a Dra para as minhas amigas e conhecidas , pois alem do conhecimento e a dedicação, ela é muito atenciosa sempre! Muita gratidão por ela! 🌹❤️"
+      Frame 5 (FRAME)
+        Group 9 (GROUP)
+          Eliane Almeida (TEXT)
+            "Eliane Almeida"
+          Group 8 (GROUP)
+            Star 6 (STAR)
+            Star 7 (STAR)
+            Star 8 (STAR)
+            Star 9 (STAR)
+            Star 10 (STAR)
+        Sou paciente da Dra. Lauriene, sua atenção, cuidado e clareza nas explicações transmitem muita segurança e acolhimento. É raro encontrar uma profissional tão humana e competente ao mesmo tempo. (TEXT)
+          "Sou paciente da Dra. Lauriene, sua atenção, cuidado e clareza nas explicações transmitem muita segurança e acolhimento. É raro encontrar uma profissional tão humana e competente ao mesmo tempo."
+  Sec7 (FRAME)
+    Frame 2 (FRAME)
+      Unna Vitta: Tudo para o seu conforto (TEXT)
+        "Unna Vitta: Tudo para o seu conforto"
+      Fundada há mais de 5 anos, foi construída a partir da idealização e do sonho do casal de médicos Lauriene Pereira e Guilherme Cunha. (TEXT)
+        "Fundada há mais de 5 anos, foi construída a partir da idealização e do sonho do casal de médicos Lauriene Pereira e Guilherme Cunha."
+      Atuando com excelência em Cirurgia Plástica e Ginecologia Regenerativa, contando com os melhores e mais modernos tratamentos. (TEXT)
+        "Atuando com excelência em Cirurgia Plástica e Ginecologia Regenerativa, contando com os melhores e mais modernos tratamentos."
+      button (INSTANCE)
+        icon / jam-icons / outline & logos / plus (INSTANCE)
+          Vector (VECTOR)
+        Text Container (FRAME)
+          Button Text (TEXT)
+            "Conheça nossa clínica"
+        icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+          Vector (VECTOR)
+    Rectangle 5 (RECTANGLE)
+      [IMAGE imageRef: 35e2370f9f18511a968fda372f5407827a0abad6]
+      [IMAGE imageRef: de164686bc70832d9c2db6a42c56809e04a56041]
+  Desktop / M / logo-center / menu + icons + copy / layout 5 (FRAME)
+    Top (FRAME)
+      _menu (INSTANCE)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Dra.Lauriene Pereira"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Tratamentos"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "A Clínica"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Fourteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Fifteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+        Menu-item (INSTANCE)
+          icon / jam-icons / outline & logos / home (INSTANCE)
+            Vector (VECTOR)
+          Menu Item (TEXT)
+            "Sixteen"
+          Badge (INSTANCE)
+            text (TEXT)
+              "99+"
+          icon / jam-icons / outline & logos / chevron-down (INSTANCE)
+            Vector (VECTOR)
+      Group 2 (GROUP)
+        Mask group (GROUP)
+          image 22 (RECTANGLE)
+            [IMAGE imageRef: 3ce40b3df82b28834584ae9466ec3a6cb4077792]
+          Rectangle 7 (RECTANGLE)
+      Social Icons (FRAME)
+        icon / jam-icons / outline & logos / youtube (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / facebook (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / twitter (INSTANCE)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / instagram (INSTANCE)
+          Vector (VECTOR)
+          Vector (VECTOR)
+          Vector (VECTOR)
+        icon / jam-icons / outline & logos / linkedin (INSTANCE)
+          Vector (VECTOR)
+    Guilherme Cunha @ 2026. Todos os direitos reservados (TEXT)
+      "Guilherme Cunha @ 2026. Todos os direitos reservados"
+  Sec7 (FRAME)
+    Rectangle 8 (RECTANGLE)
+    Frame 17 (FRAME)
+      Rectangle 5 (RECTANGLE)
+        [IMAGE imageRef: 53af1f380a1c615d4dd83130dfd45cb69060b552]
+      Frame 2 (FRAME)
+        Agende uma consulta comigo (TEXT)
+          "Agende uma consulta comigo"
+        Group 34 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Seu nome"
+          Input (FRAME)
+            Container (FRAME)
+        Group 35 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Seu whatsapp"
+          Input (FRAME)
+            Container (FRAME)
+        Group 36 (GROUP)
+          Label → Seu nome completo (TEXT)
+            "Qual o tratamento?"
+          Input (FRAME)
+            Container (FRAME)
+        button (INSTANCE)
+          icon / jam-icons / outline & logos / plus (INSTANCE)
+            Vector (VECTOR)
+          Text Container (FRAME)
+            Button Text (TEXT)
+              "Agende sua consulta"
+          icon / jam-icons / outline & logos / arrow-right (INSTANCE)
+            Vector (VECTOR)
