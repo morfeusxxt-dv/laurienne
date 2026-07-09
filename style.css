@@ -905,21 +905,17 @@ body.home-body { background: var(--bg-black); color: var(--text-white); }
     max-width: 270px;
     height: 430px;
     position: relative;
-    border-radius: 16px;
-    overflow: hidden;
+    border-radius: 0;
+    overflow: visible;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     padding: 28px 20px 36px 20px;
-    border: 1px solid rgba(216, 170, 104, 0.1);
-    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
-                box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    border: none;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .esp-card:hover {
     transform: translateY(-12px);
-    border-color: rgba(216, 170, 104, 0.45);
-    box-shadow: 0 20px 40px rgba(216, 170, 104, 0.15);
 }
 .esp-card-bg {
     position: absolute;
@@ -927,22 +923,16 @@ body.home-body { background: var(--bg-black); color: var(--text-white); }
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     z-index: 1;
+    background: transparent;
     transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .esp-card:hover .esp-card-bg {
     transform: scale(1.05);
 }
 .esp-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.45) 50%, transparent 100%);
-    z-index: 2;
+    display: none;
 }
 .esp-card-content {
     position: relative;
