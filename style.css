@@ -1159,9 +1159,8 @@ body.home-body { background: var(--bg-black); color: var(--text-white); }
     max-width: 423px;
     height: auto;
     aspect-ratio: 423/541;
-    object-fit: cover;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    object-fit: contain;
+    background: transparent;
 }
 .collage-btn {
     position: static;
