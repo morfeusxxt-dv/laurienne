@@ -5,115 +5,115 @@ const procedures = [
     {
         slug: 'cirurgia-intima-laser',
         title: 'Cirurgia Íntima com Laser CO₂',
-        image: 'assets/cirurgia-intima-laser.png',
+        image: 'assets/cirurgia-intima-laser.webp',
         description: 'A cirurgia íntima com laser de CO₂ representa um avanço extraordinário na ginecologia moderna. Utilizando tecnologia de ponta, o laser promove a vaporização precisa dos tecidos e estimula de forma intensa a produção de novo colágeno. Este procedimento é indicado para correções funcionais e estéticas da região vulvar, oferecendo uma recuperação sensivelmente mais rápida, menos edema e mínimo desconforto pós-operatório quando comparado às técnicas tradicionais.'
     },
     {
         slug: 'laser-co2-deka',
         title: 'Laser CO₂ DEKA para Ginecologia',
-        image: 'assets/laser-co2-deka.png',
+        image: 'assets/laser-co2-deka.webp',
         description: 'O Laser CO₂ DEKA é padrão ouro mundial em tratamentos ginecológicos regenerativos. Através de pulsos de energia controlados, ele atua diretamente na mucosa vaginal, promovendo a neocolagênese e restabelecendo o trofismo, a elasticidade e a lubrificação natural da região. É ideal para mulheres que sofrem com atrofia vaginal, ressecamento ou incontinência urinária leve, proporcionando melhora significativa da qualidade de vida de forma rápida e segura.'
     },
     {
         slug: 'ginecologia-regenerativa',
         title: 'Ginecologia regenerativa funcional e estética',
-        image: 'assets/ginecologia-regenerativa.png',
+        image: 'assets/ginecologia-regenerativa.webp',
         description: 'A ginecologia regenerativa é uma área da medicina que utiliza tecnologias e técnicas para restaurar a função, a saúde e a aparência da região íntima feminina. Ela trata condições como flacidez, ressecamento, atrofia, perda de sensibilidade e incontinência urinária leve, por meio de recursos como laser, bioestimuladores e outros protocolos regenerativos. Muitas mulheres convivem com esses incômodos em silêncio, por vergonha ou por acreditarem que são consequências inevitáveis da idade, dos partos ou da menopausa. Não são. Existem tratamentos seguros, minimamente invasivos e realizados em consultório que podem melhorar significativamente esses quadros. Recuperar o conforto, a função e a confiança na própria intimidade transforma a qualidade de vida de uma forma que vai muito além da estética.'
     },
     {
         slug: 'harmonizacao-intima',
         title: 'Harmonização íntima',
-        image: 'assets/harmonizacao-intima.png',
+        image: 'assets/harmonizacao-intima.webp',
         description: 'A harmonização íntima engloba um conjunto de procedimentos minimamente invasivos planejados para resgatar a simetria, o volume e a jovialidade da região vulvar. Utilizando técnicas como preenchimento com ácido hialurônico, bioestimuladores de colágeno e tecnologias regenerativas, conseguimos devolver a firmeza dos grandes lábios e suavizar imperfeições, elevando a autoestima e proporcionando maior conforto no dia a dia e nos momentos de intimidade.'
     },
     {
         slug: 'sexualidade-feminina',
         title: 'Sexualidade feminina',
-        image: 'assets/sexualidade-feminina.png',
-        description: 'O cuidado com a sexualidade feminina vai além do aspecto físico, integrando saúde emocional, bem-estar hormonal e integridade funcional. Dispomos de abordagens personalizadas para tratar queixas como dor na relação sexual (dispareunia), perda de libido e alterações de sensibilidade. Através de terapias hormonais otimizadas, regeneração da mucosa vaginal e suporte especializado, ajudamos você a reencontrar o prazer e a vivenciar sua sexualidade de forma plena e saudável.'
+        image: 'assets/sexualidade-feminina.webp',
+        description: 'O cuidado com a sexualidade feminina vai além do aspect física, integrando saúde emocional, bem-estar hormonal e integridade funcional. Dispomos de abordagens personalizadas para tratar queixas como dor na relação sexual (dispareunia), perda de libido e alterações de sensibilidade. Através de terapias hormonais otimizadas, regeneração da mucosa vaginal e suporte especializado, ajudamos você a reencontrar o prazer e a vivenciar sua sexualidade de forma plena e saudável.'
     },
     {
         slug: 'implantes-inabsorviveis',
         title: 'Implantes hormonais inabsorvíveis',
-        image: 'assets/implantes-inabsorviveis.png',
+        image: 'assets/implantes-inabsorviveis.webp',
         description: 'Os implantes hormonais inabsorvíveis são dispositivos de liberação sustentada inseridos de forma subcutânea para oferecer um tratamento hormonal preciso, contínuo e altamente individualizado. Indicados para o manejo de sintomas da menopausa, endometriose e reposição hormonal personalizada, eles evitam as oscilações típicas das vias orais ou transdérmicas, garantindo maior estabilidade, bem-estar e praticidade para a paciente ao longo de vários meses.'
     },
     {
         slug: 'ginecologia-preventiva',
         title: 'Ginecologia preventiva',
-        image: 'assets/ginecologia-preventiva.png',
+        image: 'assets/ginecologia-preventiva.webp',
         description: 'A ginecologia preventiva é o pilar fundamental para a longevidade e a saúde da mulher. Focada no rastreio precoce de patologias ginecológicas, exames periódicos detalhados e orientações de estilo de vida, ela visa antecipar riscos e promover intervenções oportunas. Nosso atendimento oferece um espaço acolhedor e criterioso para acompanhar cada fase do ciclo vital feminino, garantindo segurança e tranquilidade em todas as etapas.'
     },
     {
         slug: 'reposicao-hormonal',
         title: 'Terapia de reposição hormonal',
-        image: 'assets/reposicao-hormonal.png',
+        image: 'assets/reposicao-hormonal.webp',
         description: 'A Terapia de Reposição Hormonal (TRH) é uma ferramenta terapêutica essencial para devolver a vitalidade, a clareza mental e a saúde óssea e cardiovascular durante o climatério e a menopausa. Através de uma avaliação metabólica e hormonal minuciosa, elaboramos esquemas de reposição individualizados (preferencialmente com hormônios bioidênticos), tratando sintomas como fogachos, insônia e fadiga com o máximo de segurança clínica.'
     },
     {
         slug: 'reconstrucao-perineal',
         title: 'Reconstrução perineal',
-        image: 'assets/reconstrucao-perineal.png',
+        image: 'assets/reconstrucao-perineal.webp',
         description: 'A reconstrução perineal é um procedimento cirúrgico ou reconstrutivo focado em restabelecer a integridade anatômica e funcional dos tecidos do períneo, frequentemente afetados por partos vaginais, traumas ou envelhecimento natural. O tratamento visa corrigir o alargamento do canal vaginal e a fraqueza muscular associada, melhorando a sustentação pélvica, prevenindo distopias genitais e otimizando o conforto nas relações íntimas.'
     },
     {
         slug: 'prevencao',
         title: 'Prevenção',
-        image: 'assets/prevencao.png',
+        image: 'assets/prevencao.webp',
         description: 'Adotar uma postura ativa na prevenção é o melhor caminho para uma vida vibrante e saudável. Nosso protocolo de prevenção ginecológica e metabólica envolve consultas regulares, rastreamento ativo de desequilíbrios hormonais e inflamação crônica, além de aconselhamento preventivo personalizado. Cuidar de si hoje é o investimento que garante um envelhecimento ativo, autônomo e cheio de bem-estar.'
     },
     {
         slug: 'preenchimento-vulvar',
         title: 'Preenchimento vulvar',
-        image: 'assets/preenchimento-vulvar.png',
+        image: 'assets/preenchimento-vulvar.webp',
         description: 'O preenchimento vulvar com ácido hialurônico de alta qualidade é indicado para restaurar o volume perdido dos grandes lábios vulvares devido ao envelhecimento, perda ponderal ou alterações hormonais. Além do ganho estético evidente, devolvendo o aspecto jovial e a simetria, o procedimento tem função protetora essencial, pois restabelece a barreira física de proteção da fenda vulvar e reduz o atrito e desconforto com roupas justas.'
     },
     {
         slug: 'bioestimuladores',
         title: 'Bioestimuladores',
-        image: 'assets/bioestimuladores.png',
+        image: 'assets/bioestimuladores.webp',
         description: 'Os bioestimuladores de colágeno aplicados na região íntima são uma escolha extraordinária para combater a flacidez cutânea vulvar. Substâncias biocompatíveis são aplicadas de forma minimamente invasiva para estimular as células locais a produzirem novas fibras de colágeno progressivamente. O resultado é uma pele mais firme, espessa e revitalizada, devolvendo a elasticidade e a firmeza natural da vulva.'
     },
     {
         slug: 'implantes-absorviveis',
         title: 'Implantes hormonais absorvíveis',
-        image: 'assets/implantes-absorviveis.png',
+        image: 'assets/implantes-absorviveis.webp',
         description: 'Os implantes hormonais absorvíveis (pellets bioabsorvíveis) são inseridos subcutaneamente e liberam hormônios de forma gradual e fisiológica diretamente na corrente sanguínea. Ao final do período de tratamento, são totalmente absorvidos pelo organismo, eliminando a necessidade de remoção. É uma alternativa moderna e extremamente conveniente para a reposição hormonal, oferecendo estabilidade terapêutica e alta adesão ao tratamento.'
     },
     {
         slug: 'laqueadura-miomectomia',
         title: 'Laqueadura e Miomectomia',
-        image: 'assets/laqueadura-miomectomia.png',
+        image: 'assets/laqueadura-miomectomia.webp',
         description: 'Realizamos procedimentos cirúrgicos ginecológicos como Laqueadura (planejamento familiar definitivo) e Miomectomia (remoção de miomas uterinos preservando o útero) utilizando técnicas minimamente invasivas. Priorizamos abordagens modernas que garantem máxima preservação da anatomia feminina, menor tempo de internação, redução significativa da dor pós-operatória e uma recuperação rápida para que você retorne brevemente às suas atividades.'
     },
     {
         slug: 'perineoplastia',
         title: 'Perineoplastia',
-        image: 'assets/perineoplastia.png',
+        image: 'assets/perineoplastia.webp',
         description: 'A perineoplastia é a cirurgia plástica reconstrutiva do períneo que visa reaproximar os músculos pélvicos enfraquecidos e remover o excesso de mucosa vaginal. Indicada para corrigir a sensação de amplitude vaginal (canal frouxo) e melhorar a sustentação dos órgãos pélvicos, a cirurgia restabelece o tônus e a integridade da região íntima, promovendo benefícios significativos para a função miccional, evacuatória e sexual.'
     },
     {
         slug: 'plastica-capuz-clitoris',
         title: 'Plástica do capuz e do clitóris',
-        image: 'assets/plastica-capuz-clitoris.png',
+        image: 'assets/plastica-capuz-clitoris.webp',
         description: 'A cirurgia plástica do capuz clitoridiano (clitoroplastia ou redução do capuz) visa corrigir o excesso de pele que recobre o clitóris, promovendo maior harmonia estética e funcional. O procedimento expõe adequadamente o clitóris sem alterar sua sensibilidade vital, eliminando o desconforto físico ao vestir roupas justas ou praticar atividades físicas, além de melhorar o estímulo e a satisfação sexual feminina.'
     },
     {
         slug: 'ninfoplastia-laser-convencional',
         title: 'Cirurgia íntima a laser e convencional Ninfoplastia',
-        image: 'assets/ninfoplastia-laser-convencional.png',
+        image: 'assets/ninfoplastia-laser-convencional.webp',
         description: 'A ninfoplastia (ou labioplastia menor e maior) é a cirurgia de redução e remodelação dos lábios vaginais. Combinando a precisão do laser de CO₂ com técnicas convencionais refinadas, conseguimos remover o excesso de tecido com sangramento mínimo e cicatrização acelerada. O procedimento soluciona desconfortos estéticos e físicos (como dor ao sentar, caminhar ou durante a relação íntima), devolvendo a harmonia e o bem-estar.'
     },
     {
         slug: 'lase-intimo',
         title: 'Lase íntimo',
-        image: 'assets/lase-intimo.png',
+        image: 'assets/lase-intimo.webp',
         description: 'O lase íntimo utiliza ondas eletromagnéticas ou feixes de laser específicos para realizar um micro-rejuvenescimento térmico no canal vaginal e na vulva. O aquecimento controlado estimula intensamente o fluxo sanguíneo local, a produção de colágeno e a regeneração celular. É um tratamento altamente eficaz, indolor e realizado em consultório, indicado para combater a frouxidão vaginal, secura e incontinência urinária leve.'
     },
     {
         slug: 'clareamento-intimo',
         title: 'Clareamento íntimo',
-        image: 'assets/clareamento-intimo.png',
+        image: 'assets/clareamento-intimo.webp',
         description: 'O clareamento íntimo combina peelings químicos especializados, tecnologia a laser de alta precisão e formulações clareadoras home care exclusivas para suavizar a hiperpigmentação indesejada da região vulvar, perianal e interna das coxas. O tratamento é seguro, confortável e altamente eficaz, devolvendo a uniformidade do tom da pele e resgatando a autoconfiança e a satisfação estética da mulher com seu próprio corpo.'
     }
 ];
