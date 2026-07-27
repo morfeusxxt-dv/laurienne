@@ -76,7 +76,7 @@ const procedures = [
     },
     {
         slug: 'implantes-absorviveis',
-        title: 'Implantes hormonais absorvíveis',
+        title: 'Implantes hormonais - hormônios absorvíveis e inabsorvíveis',
         image: 'assets/implantes-absorviveis.webp',
         description: 'Os implantes hormonais absorvíveis (pellets bioabsorvíveis) são inseridos subcutaneamente e liberam hormônios de forma gradual e fisiológica diretamente na corrente sanguínea. Ao final do período de tratamento, são totalmente absorvidos pelo organismo, eliminando a necessidade de remoção. É uma alternativa moderna e extremamente conveniente para a reposição hormonal, oferecendo estabilidade terapêutica e alta adesão ao tratamento.'
     },
