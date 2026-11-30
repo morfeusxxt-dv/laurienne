@@ -76,7 +76,7 @@ const procedures = [
     },
     {
         slug: 'implantes-absorviveis',
-        title: 'Implantes hormonais - hormônios absorvíveis e inabsorvíveis',
+        title: 'Implantes hormonais absorvíveis',
         image: 'assets/implantes-absorviveis.webp',
         description: 'Os implantes hormonais absorvíveis (pellets bioabsorvíveis) são inseridos subcutaneamente e liberam hormônios de forma gradual e fisiológica diretamente na corrente sanguínea. Ao final do período de tratamento, são totalmente absorvidos pelo organismo, eliminando a necessidade de remoção. É uma alternativa moderna e extremamente conveniente para a reposição hormonal, oferecendo estabilidade terapêutica e alta adesão ao tratamento.'
     },
@@ -85,12 +85,6 @@ const procedures = [
         title: 'Laqueadura e Miomectomia',
         image: 'assets/laqueadura-miomectomia.webp',
         description: 'Realizamos procedimentos cirúrgicos ginecológicos como Laqueadura (planejamento familiar definitivo) e Miomectomia (remoção de miomas uterinos preservando o útero) utilizando técnicas minimamente invasivas. Priorizamos abordagens modernas que garantem máxima preservação da anatomia feminina, menor tempo de internação, redução significativa da dor pós-operatória e uma recuperação rápida para que você retorne brevemente às suas atividades.'
-    },
-    {
-        slug: 'perineoplastia',
-        title: 'Perineoplastia',
-        image: 'assets/perineoplastia.webp',
-        description: 'A perineoplastia é a cirurgia plástica reconstrutiva do períneo que visa reaproximar os músculos pélvicos enfraquecidos e remover o excesso de mucosa vaginal. Indicada para corrigir a sensação de amplitude vaginal (canal frouxo) e melhorar a sustentação dos órgãos pélvicos, a cirurgia restabelece o tônus e a integridade da região íntima, promovendo benefícios significativos para a função miccional, evacuatória e sexual.'
     },
     {
         slug: 'plastica-capuz-clitoris',
@@ -105,10 +99,10 @@ const procedures = [
         description: 'A ninfoplastia (ou labioplastia menor e maior) é a cirurgia de redução e remodelação dos lábios vaginais. Combinando a precisão do laser de CO₂ com técnicas convencionais refinadas, conseguimos remover o excesso de tecido com sangramento mínimo e cicatrização acelerada. O procedimento soluciona desconfortos estéticos e físicos (como dor ao sentar, caminhar ou durante a relação íntima), devolvendo a harmonia e o bem-estar.'
     },
     {
-        slug: 'lase-intimo',
-        title: 'Lase íntimo',
-        image: 'assets/lase-intimo.webp',
-        description: 'O lase íntimo utiliza ondas eletromagnéticas ou feixes de laser específicos para realizar um micro-rejuvenescimento térmico no canal vaginal e na vulva. O aquecimento controlado estimula intensamente o fluxo sanguíneo local, a produção de colágeno e a regeneração celular. É um tratamento altamente eficaz, indolor e realizado em consultório, indicado para combater a frouxidão vaginal, secura e incontinência urinária leve.'
+        slug: 'laser-intimo',
+        title: 'Laser íntimo',
+        image: 'assets/laser-intimo.webp',
+        description: 'O laser íntimo utiliza ondas eletromagnéticas ou feixes de laser específicos para realizar um micro-rejuvenescimento térmico no canal vaginal e na vulva. O aquecimento controlado estimula intensamente o fluxo sanguíneo local, a produção de colágeno e a regeneração celular. É um tratamento altamente eficaz, indolor e realizado em consultório, indicado para combater a frouxidão vaginal, secura e incontinência urinária leve.'
     },
     {
         slug: 'clareamento-intimo',
@@ -246,7 +240,7 @@ const template = (p) => `<!DOCTYPE html>
 <section class="section-pad" style="background: var(--bg-white); padding-top: 50px; border-top: 1px solid rgba(103, 29, 35, 0.15);">
     <div class="container" style="max-width: 1200px; display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
         <div style="flex: 1; min-width: 300px;">
-            <img src="assets/figma_lauriene_-_home_-_desktop_img_10.png" alt="Dra. Lauriene no consultório" style="width: 100%; background: transparent; border-radius: 8px;">
+            <img src="assets/agende-consulta.webp" alt="Dra. Lauriene no consultório" style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
         </div>
         <div class="contact-form-card" style="flex: 1.2; min-width: 300px;">
             <h2><span class="serif-italic">Agende</span> uma consulta comigo</h2>
@@ -308,4 +302,4 @@ procedures.forEach(p => {
     fs.writeFileSync(filepath, template(p), 'utf8');
     console.log(`Generated ${filename}`);
 });
-console.log('All 19 subpages generated successfully!');
+console.log(`All ${procedures.length} subpages generated successfully!`);
